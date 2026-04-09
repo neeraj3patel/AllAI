@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+
+# dotenv environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vite
+.vite
+
+# VSCode
+.vscode/
+
+# Firebase admin SDK private key
+serviceAccountKey.json
+
+# Coverage
+coverage/
+
+# Misc
+*.local
